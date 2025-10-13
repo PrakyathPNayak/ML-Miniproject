@@ -1,0 +1,98 @@
+{
+  "model": "bernoulli_nb",
+  "preprocessing": "keep_all",
+  "feature_type": "binary",
+  "test_metrics": {
+    "model_name": "bernoulli_nb",
+    "accuracy": 0.4932,
+    "macro_precision": 0.48959435626102293,
+    "macro_recall": 0.4899583919010376,
+    "macro_f1": 0.486761941797913,
+    "per_class": {
+      "Democrat": {
+        "precision": 0.5085714285714286,
+        "recall": 0.5852998065764023,
+        "f1": 0.5442446043165468
+      },
+      "Republican": {
+        "precision": 0.4706172839506173,
+        "recall": 0.3946169772256729,
+        "f1": 0.4292792792792793
+      }
+    },
+    "confusion_matrix": [
+      [
+        1513,
+        1072
+      ],
+      [
+        1462,
+        953
+      ]
+    ],
+    "statistics": {
+      "chi_square": 121.82082487355383,
+      "p_value": 2.5265541789540293e-28,
+      "class_distribution": {
+        "predicted": {
+          "Democrat": 2975,
+          "Republican": 2025
+        },
+        "actual": {
+          "Democrat": 2585,
+          "Republican": 2415
+        }
+      }
+    },
+    "training_time": 0.019693,
+    "chi_square": 121.82082487355383,
+    "p_value": 2.5265541789540293e-28
+  },
+  "article_metrics": {
+    "model_name": "bernoulli_nb_articles",
+    "accuracy": 0.6,
+    "macro_precision": 0.6,
+    "macro_recall": 0.6,
+    "macro_f1": 0.6,
+    "per_class": {
+      "Democrat": {
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6
+      },
+      "Republican": {
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6
+      }
+    },
+    "confusion_matrix": [
+      [
+        21,
+        14
+      ],
+      [
+        14,
+        21
+      ]
+    ],
+    "statistics": {
+      "chi_square": 0.0,
+      "p_value": 1.0,
+      "class_distribution": {
+        "predicted": {
+          "Republican": 35,
+          "Democrat": 35
+        },
+        "actual": {
+          "Democrat": 35,
+          "Republican": 35
+        }
+      }
+    }
+  },
+  "model_params": {
+    "vocab_size": 11679,
+    "feature_sparsity": 0.00252275276191055
+  }
+}

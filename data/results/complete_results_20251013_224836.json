@@ -1,0 +1,812 @@
+[
+  {
+    "model": "bernoulli_nb",
+    "preprocessing": "no_handles_no_hashtags_no_punct",
+    "test_metrics": {
+      "model_name": "bernoulli_nb",
+      "accuracy": 0.4880727647159773,
+      "macro_precision": 0.4919615609422129,
+      "macro_recall": 0.49189405587970103,
+      "macro_f1": 0.48780992621367464,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.548470328050129,
+          "recall": 0.4584103512014787,
+          "f1": 0.4994126531297198
+        },
+        "Republican": {
+          "precision": 0.43545279383429675,
+          "recall": 0.5253777605579233,
+          "f1": 0.4762071992976295
+        }
+      },
+      "confusion_matrix": [
+        [
+          1488,
+          1758
+        ],
+        [
+          1225,
+          1356
+        ]
+      ],
+      "statistics": {
+        "chi_square": 12.118709093396147,
+        "p_value": 0.000499184483892546,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 3114,
+            "Democrat": 2713
+          },
+          "actual": {
+            "Democrat": 3246,
+            "Republican": 2581
+          }
+        }
+      }
+    },
+    "article_metrics": {
+      "model_name": "bernoulli_nb_articles",
+      "accuracy": 0.5714285714285714,
+      "macro_precision": 0.5716625716625716,
+      "macro_recall": 0.5714285714285714,
+      "macro_f1": 0.571078431372549,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5757575757575758,
+          "recall": 0.5428571428571428,
+          "f1": 0.5588235294117647
+        },
+        "Republican": {
+          "precision": 0.5675675675675675,
+          "recall": 0.6,
+          "f1": 0.5833333333333334
+        }
+      },
+      "confusion_matrix": [
+        [
+          19,
+          16
+        ],
+        [
+          14,
+          21
+        ]
+      ],
+      "statistics": {
+        "chi_square": 0.22857142857142856,
+        "p_value": 0.6325851216960415,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 37,
+            "Democrat": 33
+          },
+          "actual": {
+            "Democrat": 35,
+            "Republican": 35
+          }
+        }
+      }
+    }
+  },
+  {
+    "model": "multinomial_nb",
+    "preprocessing": "no_handles_no_hashtags_no_punct",
+    "test_metrics": {
+      "model_name": "multinomial_nb",
+      "accuracy": 0.49219152222412904,
+      "macro_precision": 0.495554413276893,
+      "macro_recall": 0.4955115382971872,
+      "macro_f1": 0.4918083646265043,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5523531557825611,
+          "recall": 0.46642020948860136,
+          "f1": 0.5057624853850008
+        },
+        "Republican": {
+          "precision": 0.4387556707712249,
+          "recall": 0.524602867105773,
+          "f1": 0.4778542438680078
+        }
+      },
+      "confusion_matrix": [
+        [
+          1514,
+          1732
+        ],
+        [
+          1227,
+          1354
+        ]
+      ],
+      "statistics": {
+        "chi_square": 17.805265885614173,
+        "p_value": 2.44705060551743e-05,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 3086,
+            "Democrat": 2741
+          },
+          "actual": {
+            "Democrat": 3246,
+            "Republican": 2581
+          }
+        }
+      }
+    },
+    "article_metrics": {
+      "model_name": "multinomial_nb_articles",
+      "accuracy": 0.5714285714285714,
+      "macro_precision": 0.5716625716625716,
+      "macro_recall": 0.5714285714285714,
+      "macro_f1": 0.571078431372549,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5757575757575758,
+          "recall": 0.5428571428571428,
+          "f1": 0.5588235294117647
+        },
+        "Republican": {
+          "precision": 0.5675675675675675,
+          "recall": 0.6,
+          "f1": 0.5833333333333334
+        }
+      },
+      "confusion_matrix": [
+        [
+          19,
+          16
+        ],
+        [
+          14,
+          21
+        ]
+      ],
+      "statistics": {
+        "chi_square": 0.22857142857142856,
+        "p_value": 0.6325851216960415,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 37,
+            "Democrat": 33
+          },
+          "actual": {
+            "Democrat": 35,
+            "Republican": 35
+          }
+        }
+      }
+    }
+  },
+  {
+    "model": "linear_svc",
+    "preprocessing": "no_handles_no_hashtags_no_punct",
+    "test_metrics": {
+      "model_name": "linear_svc",
+      "accuracy": 0.4916766775356101,
+      "macro_precision": 0.49937206310807764,
+      "macro_recall": 0.4993753824037118,
+      "macro_f1": 0.49162096444298664,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5563492063492064,
+          "recall": 0.4319162045594578,
+          "f1": 0.4862989941033645
+        },
+        "Republican": {
+          "precision": 0.4423949198669489,
+          "recall": 0.5668345602479659,
+          "f1": 0.4969429347826087
+        }
+      },
+      "confusion_matrix": [
+        [
+          1402,
+          1844
+        ],
+        [
+          1118,
+          1463
+        ]
+      ],
+      "statistics": {
+        "chi_square": 2.5880232172019664,
+        "p_value": 0.1076746447866292,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 3307,
+            "Democrat": 2520
+          },
+          "actual": {
+            "Democrat": 3246,
+            "Republican": 2581
+          }
+        }
+      }
+    },
+    "article_metrics": {
+      "model_name": "linear_svc_articles",
+      "accuracy": 0.6285714285714286,
+      "macro_precision": 0.630272952853598,
+      "macro_recall": 0.6285714285714286,
+      "macro_f1": 0.6273546273546273,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.6451612903225806,
+          "recall": 0.5714285714285714,
+          "f1": 0.6060606060606061
+        },
+        "Republican": {
+          "precision": 0.6153846153846154,
+          "recall": 0.6857142857142857,
+          "f1": 0.6486486486486487
+        }
+      },
+      "confusion_matrix": [
+        [
+          20,
+          15
+        ],
+        [
+          11,
+          24
+        ]
+      ],
+      "statistics": {
+        "chi_square": 0.9142857142857143,
+        "p_value": 0.3389798439791193,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 39,
+            "Democrat": 31
+          },
+          "actual": {
+            "Democrat": 35,
+            "Republican": 35
+          }
+        }
+      }
+    }
+  },
+  {
+    "model": "bernoulli_nb",
+    "preprocessing": "keep_all",
+    "test_metrics": {
+      "model_name": "bernoulli_nb",
+      "accuracy": 0.49287798180882103,
+      "macro_precision": 0.4911562859561085,
+      "macro_recall": 0.4910476650187648,
+      "macro_f1": 0.4902295842896027,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5484838387204265,
+          "recall": 0.5070856438693777,
+          "f1": 0.526972947014567
+        },
+        "Republican": {
+          "precision": 0.4338287331917905,
+          "recall": 0.47500968616815187,
+          "f1": 0.4534862215646384
+        }
+      },
+      "confusion_matrix": [
+        [
+          1646,
+          1600
+        ],
+        [
+          1355,
+          1226
+        ]
+      ],
+      "statistics": {
+        "chi_square": 41.74847987437464,
+        "p_value": 1.038029248880948e-10,
+        "class_distribution": {
+          "predicted": {
+            "Democrat": 3001,
+            "Republican": 2826
+          },
+          "actual": {
+            "Democrat": 3246,
+            "Republican": 2581
+          }
+        }
+      }
+    },
+    "article_metrics": {
+      "model_name": "bernoulli_nb_articles",
+      "accuracy": 0.5714285714285714,
+      "macro_precision": 0.5714285714285714,
+      "macro_recall": 0.5714285714285714,
+      "macro_f1": 0.5714285714285714,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5714285714285714,
+          "recall": 0.5714285714285714,
+          "f1": 0.5714285714285714
+        },
+        "Republican": {
+          "precision": 0.5714285714285714,
+          "recall": 0.5714285714285714,
+          "f1": 0.5714285714285714
+        }
+      },
+      "confusion_matrix": [
+        [
+          20,
+          15
+        ],
+        [
+          15,
+          20
+        ]
+      ],
+      "statistics": {
+        "chi_square": 0.0,
+        "p_value": 1.0,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 35,
+            "Democrat": 35
+          },
+          "actual": {
+            "Democrat": 35,
+            "Republican": 35
+          }
+        }
+      }
+    }
+  },
+  {
+    "model": "multinomial_nb",
+    "preprocessing": "keep_all",
+    "test_metrics": {
+      "model_name": "multinomial_nb",
+      "accuracy": 0.4987128882787026,
+      "macro_precision": 0.4991926725654292,
+      "macro_recall": 0.49918207680516635,
+      "macro_f1": 0.49730841652006635,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5562478366216684,
+          "recall": 0.49507085643869375,
+          "f1": 0.523879380603097
+        },
+        "Republican": {
+          "precision": 0.4421375085091899,
+          "recall": 0.503293297171639,
+          "f1": 0.4707374524370357
+        }
+      },
+      "confusion_matrix": [
+        [
+          1607,
+          1639
+        ],
+        [
+          1282,
+          1299
+        ]
+      ],
+      "statistics": {
+        "chi_square": 65.97963839737902,
+        "p_value": 4.556054858874812e-16,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 2938,
+            "Democrat": 2889
+          },
+          "actual": {
+            "Democrat": 3246,
+            "Republican": 2581
+          }
+        }
+      }
+    },
+    "article_metrics": {
+      "model_name": "multinomial_nb_articles",
+      "accuracy": 0.5714285714285714,
+      "macro_precision": 0.5716625716625716,
+      "macro_recall": 0.5714285714285714,
+      "macro_f1": 0.571078431372549,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5757575757575758,
+          "recall": 0.5428571428571428,
+          "f1": 0.5588235294117647
+        },
+        "Republican": {
+          "precision": 0.5675675675675675,
+          "recall": 0.6,
+          "f1": 0.5833333333333334
+        }
+      },
+      "confusion_matrix": [
+        [
+          19,
+          16
+        ],
+        [
+          14,
+          21
+        ]
+      ],
+      "statistics": {
+        "chi_square": 0.22857142857142856,
+        "p_value": 0.6325851216960415,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 37,
+            "Democrat": 33
+          },
+          "actual": {
+            "Democrat": 35,
+            "Republican": 35
+          }
+        }
+      }
+    }
+  },
+  {
+    "model": "linear_svc",
+    "preprocessing": "keep_all",
+    "test_metrics": {
+      "model_name": "linear_svc",
+      "accuracy": 0.48498369658486357,
+      "macro_precision": 0.49207411025669573,
+      "macro_recall": 0.49209798463247345,
+      "macro_f1": 0.4849640379878638,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5481335952848723,
+          "recall": 0.4297597042513863,
+          "f1": 0.4817820756346054
+        },
+        "Republican": {
+          "precision": 0.4360146252285192,
+          "recall": 0.5544362650135606,
+          "f1": 0.48814600034112227
+        }
+      },
+      "confusion_matrix": [
+        [
+          1395,
+          1851
+        ],
+        [
+          1150,
+          1431
+        ]
+      ],
+      "statistics": {
+        "chi_square": 0.9013915854592174,
+        "p_value": 0.3424088498258057,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 3282,
+            "Democrat": 2545
+          },
+          "actual": {
+            "Democrat": 3246,
+            "Republican": 2581
+          }
+        }
+      }
+    },
+    "article_metrics": {
+      "model_name": "linear_svc_articles",
+      "accuracy": 0.5285714285714286,
+      "macro_precision": 0.5291666666666667,
+      "macro_recall": 0.5285714285714286,
+      "macro_f1": 0.5261538461538462,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5333333333333333,
+          "recall": 0.45714285714285713,
+          "f1": 0.49230769230769234
+        },
+        "Republican": {
+          "precision": 0.525,
+          "recall": 0.6,
+          "f1": 0.56
+        }
+      },
+      "confusion_matrix": [
+        [
+          16,
+          19
+        ],
+        [
+          14,
+          21
+        ]
+      ],
+      "statistics": {
+        "chi_square": 1.4285714285714286,
+        "p_value": 0.23199772362873072,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 40,
+            "Democrat": 30
+          },
+          "actual": {
+            "Democrat": 35,
+            "Republican": 35
+          }
+        }
+      }
+    }
+  },
+  {
+    "model": "bernoulli_nb",
+    "preprocessing": "keep_hashtags",
+    "test_metrics": {
+      "model_name": "bernoulli_nb",
+      "accuracy": 0.49099021795091813,
+      "macro_precision": 0.494368306933479,
+      "macro_recall": 0.49431422526291113,
+      "macro_f1": 0.49061094329488164,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.551094890510949,
+          "recall": 0.4651879235982748,
+          "f1": 0.5045105245573004
+        },
+        "Republican": {
+          "precision": 0.4376417233560091,
+          "recall": 0.5234405269275475,
+          "f1": 0.47671136203246295
+        }
+      },
+      "confusion_matrix": [
+        [
+          1510,
+          1736
+        ],
+        [
+          1230,
+          1351
+        ]
+      ],
+      "statistics": {
+        "chi_square": 17.58339558024265,
+        "p_value": 2.749788684409761e-05,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 3087,
+            "Democrat": 2740
+          },
+          "actual": {
+            "Democrat": 3246,
+            "Republican": 2581
+          }
+        }
+      }
+    },
+    "article_metrics": {
+      "model_name": "bernoulli_nb_articles",
+      "accuracy": 0.5285714285714286,
+      "macro_precision": 0.5285947712418301,
+      "macro_recall": 0.5285714285714285,
+      "macro_f1": 0.5284751990202081,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5277777777777778,
+          "recall": 0.5428571428571428,
+          "f1": 0.5352112676056338
+        },
+        "Republican": {
+          "precision": 0.5294117647058824,
+          "recall": 0.5142857142857142,
+          "f1": 0.5217391304347826
+        }
+      },
+      "confusion_matrix": [
+        [
+          19,
+          16
+        ],
+        [
+          17,
+          18
+        ]
+      ],
+      "statistics": {
+        "chi_square": 0.05714285714285714,
+        "p_value": 0.8110701293339075,
+        "class_distribution": {
+          "predicted": {
+            "Democrat": 36,
+            "Republican": 34
+          },
+          "actual": {
+            "Democrat": 35,
+            "Republican": 35
+          }
+        }
+      }
+    }
+  },
+  {
+    "model": "multinomial_nb",
+    "preprocessing": "keep_hashtags",
+    "test_metrics": {
+      "model_name": "multinomial_nb",
+      "accuracy": 0.4916766775356101,
+      "macro_precision": 0.4945904457903562,
+      "macro_recall": 0.4945334919406068,
+      "macro_f1": 0.4911748196662543,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5513748191027497,
+          "recall": 0.46950092421441775,
+          "f1": 0.5071547420965058
+        },
+        "Republican": {
+          "precision": 0.43780607247796277,
+          "recall": 0.5195660596667958,
+          "f1": 0.47519489723600283
+        }
+      },
+      "confusion_matrix": [
+        [
+          1524,
+          1722
+        ],
+        [
+          1240,
+          1341
+        ]
+      ],
+      "statistics": {
+        "chi_square": 23.292208954817696,
+        "p_value": 1.391625791416626e-06,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 3063,
+            "Democrat": 2764
+          },
+          "actual": {
+            "Democrat": 3246,
+            "Republican": 2581
+          }
+        }
+      }
+    },
+    "article_metrics": {
+      "model_name": "multinomial_nb_articles",
+      "accuracy": 0.5428571428571428,
+      "macro_precision": 0.5428571428571428,
+      "macro_recall": 0.5428571428571428,
+      "macro_f1": 0.5428571428571428,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.5428571428571428,
+          "recall": 0.5428571428571428,
+          "f1": 0.5428571428571428
+        },
+        "Republican": {
+          "precision": 0.5428571428571428,
+          "recall": 0.5428571428571428,
+          "f1": 0.5428571428571428
+        }
+      },
+      "confusion_matrix": [
+        [
+          19,
+          16
+        ],
+        [
+          16,
+          19
+        ]
+      ],
+      "statistics": {
+        "chi_square": 0.0,
+        "p_value": 1.0,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 35,
+            "Democrat": 35
+          },
+          "actual": {
+            "Democrat": 35,
+            "Republican": 35
+          }
+        }
+      }
+    }
+  },
+  {
+    "model": "linear_svc",
+    "preprocessing": "keep_hashtags",
+    "test_metrics": {
+      "model_name": "linear_svc",
+      "accuracy": 0.4956238201475888,
+      "macro_precision": 0.5032103044345987,
+      "macro_recall": 0.503196017725628,
+      "macro_f1": 0.4955836497799416,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.56069592724397,
+          "recall": 0.43684534812076403,
+          "f1": 0.49108225108225106
+        },
+        "Republican": {
+          "precision": 0.44572468162522744,
+          "recall": 0.5695466873304921,
+          "f1": 0.5000850484776322
+        }
+      },
+      "confusion_matrix": [
+        [
+          1418,
+          1828
+        ],
+        [
+          1111,
+          1470
+        ]
+      ],
+      "statistics": {
+        "chi_square": 1.880681209167997,
+        "p_value": 0.17025674407345603,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 3298,
+            "Democrat": 2529
+          },
+          "actual": {
+            "Democrat": 3246,
+            "Republican": 2581
+          }
+        }
+      }
+    },
+    "article_metrics": {
+      "model_name": "linear_svc_articles",
+      "accuracy": 0.6,
+      "macro_precision": 0.6030277544154752,
+      "macro_recall": 0.6,
+      "macro_f1": 0.5970394736842105,
+      "per_class": {
+        "Democrat": {
+          "precision": 0.6206896551724138,
+          "recall": 0.5142857142857142,
+          "f1": 0.5625
+        },
+        "Republican": {
+          "precision": 0.5853658536585366,
+          "recall": 0.6857142857142857,
+          "f1": 0.631578947368421
+        }
+      },
+      "confusion_matrix": [
+        [
+          18,
+          17
+        ],
+        [
+          11,
+          24
+        ]
+      ],
+      "statistics": {
+        "chi_square": 2.057142857142857,
+        "p_value": 0.15149399240421593,
+        "class_distribution": {
+          "predicted": {
+            "Republican": 41,
+            "Democrat": 29
+          },
+          "actual": {
+            "Democrat": 35,
+            "Republican": 35
+          }
+        }
+      }
+    }
+  }
+]

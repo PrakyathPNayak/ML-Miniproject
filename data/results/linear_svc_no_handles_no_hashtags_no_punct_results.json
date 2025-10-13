@@ -1,0 +1,98 @@
+{
+  "model": "linear_svc",
+  "preprocessing": "no_handles_no_hashtags_no_punct",
+  "feature_type": "tf-idf",
+  "test_metrics": {
+    "model_name": "linear_svc",
+    "accuracy": 0.4818,
+    "macro_precision": 0.4812221980895927,
+    "macro_recall": 0.4812206911189335,
+    "macro_f1": 0.4812212712013013,
+    "per_class": {
+      "Democrat": {
+        "precision": 0.4988381099922541,
+        "recall": 0.4982591876208897,
+        "f1": 0.49854848074317787
+      },
+      "Republican": {
+        "precision": 0.46360628618693134,
+        "recall": 0.46418219461697724,
+        "f1": 0.46389406165942476
+      }
+    },
+    "confusion_matrix": [
+      [
+        1288,
+        1297
+      ],
+      [
+        1294,
+        1121
+      ]
+    ],
+    "statistics": {
+      "chi_square": 0.007208332832754664,
+      "p_value": 0.9323393802827888,
+      "class_distribution": {
+        "predicted": {
+          "Democrat": 2582,
+          "Republican": 2418
+        },
+        "actual": {
+          "Democrat": 2585,
+          "Republican": 2415
+        }
+      }
+    },
+    "training_time": 0.135047,
+    "chi_square": 0.007208332832754664,
+    "p_value": 0.9323393802827888
+  },
+  "article_metrics": {
+    "model_name": "linear_svc_articles",
+    "accuracy": 0.4857142857142857,
+    "macro_precision": 0.4856674856674857,
+    "macro_recall": 0.48571428571428565,
+    "macro_f1": 0.4852941176470588,
+    "per_class": {
+      "Democrat": {
+        "precision": 0.48484848484848486,
+        "recall": 0.45714285714285713,
+        "f1": 0.47058823529411764
+      },
+      "Republican": {
+        "precision": 0.4864864864864865,
+        "recall": 0.5142857142857142,
+        "f1": 0.5
+      }
+    },
+    "confusion_matrix": [
+      [
+        16,
+        19
+      ],
+      [
+        17,
+        18
+      ]
+    ],
+    "statistics": {
+      "chi_square": 0.22857142857142856,
+      "p_value": 0.6325851216960415,
+      "class_distribution": {
+        "predicted": {
+          "Republican": 37,
+          "Democrat": 33
+        },
+        "actual": {
+          "Democrat": 35,
+          "Republican": 35
+        }
+      }
+    }
+  },
+  "model_params": {
+    "vocab_size": 10019,
+    "feature_sparsity": 0.0028293313434262376
+  }
+}
