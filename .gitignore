@@ -1,0 +1,14 @@
+# Large raw datasets
+data/*.csv
+data/tweets_json/
+tweets_json/
+
+# Model / binary artifacts
+*.pkl
+*.h5
+*.pt
+*.pth
+
+# Environment files / secrets
+.env
+.env.*
